@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tumble Kart GP — 8-kart pseudo-3D racing</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(1200px 700px at 50% 30%, #1d2a4a 0%, #0b1020 70%);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    height: 100%; display: flex;
+    align-items: center; justify-content: center;
+  }
+  canvas {
+    width: 100vw; height: 100vh; display: block;
+    background: #8fd4f7;
+  }
+  #hint {
+    position: fixed; left: 50%; bottom: 6px; transform: translateX(-50%);
+    color: rgba(255,255,255,0.85); font-size: 13px; font-weight: 600;
+    letter-spacing: 0.02em; user-select: none; pointer-events: none;
+    background: rgba(10,14,28,0.45); padding: 3px 14px; border-radius: 999px;
+    white-space: nowrap;
+  }
+  @media (max-height: 760px) { #hint { display: none; } }
+  #hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">🏎 <b>Turbo Tumble Kart GP</b> · ↑ drive · ←/→ steer · SHIFT drift · SPACE item · 1/2 track · M menu</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
